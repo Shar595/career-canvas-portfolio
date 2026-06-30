@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "professional-portrait",
+      "description": "A professional portrait of Sharon Nancoo.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "project-ai-agent",
+      "description": "Visual for AI Agent Fundamentals Project.",
+      "imageUrl": "/AIAgentCertificate.png", 
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "project-circuit-simulations",
+      "description": "Visual for Interactive Circuit Simulations project.",
+      "imageUrl": "/CircuitSimulation.png",
+      "imageHint": "electronics"
+    },
+    {
+      "id": "project-engineering-simulations",
+      "description": "Visual for Engineering Job Simulations Portfolio.",
+      "imageUrl": "/EngineeringSimulation.png",
+      "imageHint": "engineering"
+    },
+    {
+      "id": "project-professional-skills",
+      "description": "Visual for Professional Skills Development Projects.",
+      "imageUrl": "/ProfessionalSkills.png",
+      "imageHint": "teamwork"
+    },
+    {
+      "id": "project-smart-home",
+      "description": "Visual for Smart Home Automation project.",
+      "imageUrl": "/Screenshot 2026-06-18 152455.png",
+      "imageHint": "Arduino circuit"
+    },
+    {
+      "id": "project-iot-traffic-light",
+      "description": "Visual for IoT Traffic Light project.",
+     "imageUrl": "/Screenshot 2026-06-16 144843.png",
+      "imageHint": "city tech"
+    },
+    {
+      "id": "project-vitalsense",
+      "description": "Visual for VitalSense AI-Powered Health Companion.",
+      "imageUrl": "/VitalSense.png",
+      "imageHint": "health dashboard"
+    }
+  ]
+} 
